@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8fc">
+  <title>Feature Card UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>FEATURE CARD UI UPGRADE</h1>
+      <p>HTML | CSS</p>
+    </header>
+
+    <section class="cards" aria-label="Feature card design comparison">
+      <div class="card-column">
+        <h2>BASIC FEATURE CARD</h2>
+        <article class="basic-card">
+          <span class="basic-number">01</span>
+          <div class="basic-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M9 8h25M9 8v31h31V19M15 33l5-1 19-19-4-4-19 19-1 5Z"/></svg>
+          </div>
+          <div class="basic-content">
+            <h3>UI / UX<br>Creative Design</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse fuga adipisicing elit.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-column">
+        <h2>PREMIUM FEATURE CARD</h2>
+        <article class="premium-card" tabindex="0">
+          <svg class="premium-liquid" viewBox="0 0 300 300" preserveAspectRatio="none" aria-hidden="true">
+            <path class="liquid-main" d="M158 -20H320V215C292 177 264 148 218 135C170 122 143 104 149 62C154 30 170 5 158 -20Z"/>
+            <path class="liquid-light" d="M174 -10H320V180C285 145 261 125 221 112C178 98 164 73 173 40C179 17 183 2 174 -10Z"/>
+          </svg>
+          <div class="premium-number">01</div>
+          <div class="premium-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M9 8h25M9 8v31h31V19M15 33l5-1 19-19-4-4-19 19-1 5Z"/></svg>
+          </div>
+          <div class="premium-content">
+            <div class="premium-label">UI / UX</div>
+            <h3>Creative <br>Design</h3>
+            <div class="premium-line"></div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse fuga adipisicing elit.</p>
+          </div>
+          <div class="premium-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+        </article>
+      </div>
+    </section>
+
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+
+    <section class="code-panels" aria-label="Code shown in the tutorial">
+      <div class="code-panel">
+        <div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+        <pre><code>&lt;div class="premium-card"&gt;
+  &lt;svg class="premium-liquid"&gt;&lt;/svg&gt;
+  &lt;div class="premium-number"&gt;01&lt;/div&gt;
+  &lt;div class="premium-icon"&gt;&lt;/div&gt;
+  &lt;div class="premium-content"&gt;
+    &lt;div class="premium-label"&gt;
+      UI / UX
+    &lt;/div&gt;
+    &lt;h3&gt;Creative &lt;br&gt;Design&lt;/h3&gt;
+    &lt;div class="premium-line"&gt;&lt;/div&gt;
+    &lt;p&gt;Lorem ipsum dolor sit amet...&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="premium-orbit"&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+      </div>
+      <div class="code-panel">
+        <div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+        <pre><code>.premium-card {
+  position: relative;
+  padding: 30px 36px 60px 36px;
+  isolation: isolate;
+  transition: all .5s ease;
+  box-shadow: 0 18px 50px
+    rgba(102, 50, 220, .13);
+}
+
+.premium-liquid {
+  transform: scale(1);
+  transition:
+    transform 1s
+    cubic-bezier(.16, 1, .3, 1);
+}
+
+.premium-card:hover .premium-liquid {
+  transform: scale(5.2);
+}</code></pre>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
